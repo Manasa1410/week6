@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    color:black;
+}
+
+nav ul{
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style-type: none;
+    background-color:white;
+}
+
+nav ul a
+{
+    text-decoration:  none;
+    font-size: 1.5rem;
+    color:rgb(19, 132, 173);
+}
+nav ul a:hover
+{
+    width:200px;
+
+}
+
+main .part1{
+    background-color:rgb(19, 132, 173);
+    color: white;
+    height:250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:15px;
+}
+
+main .part2{
+    display: flex;
+    padding:20px;
+}
+
+main .part2 .sec1 p{
+    padding:5px;
+    width:400px;
+}
+main .part2 .sec2 img{
+    margin-left: 130px;
+}
+
+main .part2 .sec2 p{
+    padding: 5px;
+    width:400px;
+}
+
+main .part2 .sec3 p{
+    padding:5px;
+    width:400px;
+}
+
+@media (max-width: 900px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav ul {
+        width: 100%;
+        justify-content: space-evenly;
+    }
+
+    main .part2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main .part2 .sec1 p,
+    main .part2 .sec2 p,
+    main .part2 .sec3 p {
+        width: 100%;
+        max-width: 600px;
+        text-align: center;
+    }
+
+    main .part2 .sec2 img {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 500px) {
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+
+    nav ul a {
+        font-size: 1.2rem;
+    }
+
+    main .part1 {
+        height: auto;
+        padding: 30px 10px;
+        text-align: center;
+    }
+
+    main .part2 {
+        padding: 15px;
+    }
+
+}
